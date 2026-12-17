@@ -124,12 +124,12 @@ var NUM_WA = '393420416390';
 var GIORNI = 7;
 var CHIAVE = 'debeauty_richiesta_assistenza';
 
-// costo della diagnosi: 240 € (regime forfettario, senza IVA); per un caso particolare il link ?d=… lo cambia
-var costo = (new URLSearchParams(location.search).get('d') || '').replace(/[^0-9.,]/g, '') || '240';
+// costo della diagnosi: 200 € (regime forfettario, senza IVA); per un caso particolare il link ?d=… lo cambia
+var costo = (new URLSearchParams(location.search).get('d') || '').replace(/[^0-9.,]/g, '') || '200';
 var testoCosto = 'Costo della diagnosi: ' + costo + ' €';
 var CONDIZIONI = [
   'La diagnosi si esegue nel laboratorio DEBEAUTY di Monastir (CA). ' + testoCosto + ', compreso nella riparazione se il preventivo viene accettato.',
-  'Il trasporto con DHL Express è a carico del cliente e si conteggia a parte.',
+  'Il trasporto tramite corriere è a carico del cliente e si conteggia a parte.',
   "All'arrivo lo stato dell'apparecchio viene documentato con foto, che vengono inviate al cliente.",
   'Oltre alla diagnosi non si esegue nessun intervento senza un preventivo accettato per iscritto.',
   'Entro ' + GIORNI + " giorni dal preventivo il cliente lo accetta o chiede la restituzione dell'apparecchio."
